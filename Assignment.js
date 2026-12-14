@@ -26,7 +26,7 @@ let student = [{
    }
 ];
 
-//Using conditional statements 
+//Using conditional statements (if and else)
 if(student[0].score >=50){
     console.log("passed")
 }
